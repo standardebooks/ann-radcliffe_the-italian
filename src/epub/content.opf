@@ -2,8 +2,8 @@
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/ann-radcliffe/the-italian</dc:identifier>
-		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<dc:date>2026-12-01T22:15:35Z</dc:date>
+		<meta property="dcterms:modified">2026-12-01T22:15:35Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<meta property="rdf:type">http://schema.org/Book</meta>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
@@ -31,10 +31,10 @@
 		<dc:title id="title">The Italian</dc:title>
 		<meta property="file-as" refines="#title">Italian, The</meta>
 		<meta property="title-type" refines="#title">main</meta>
-		<dc:title id="subtitle">Or, The Confessional of the Black Penitents: A Romancee</dc:title>
+		<dc:title id="subtitle">Or, The Confessional of the Black Penitents: A Romance</dc:title>
 		<meta property="file-as" refines="#subtitle">Or, The Confessional of the Black Penitents: A Romance</meta>
 		<meta property="title-type" refines="#subtitle">subtitle</meta>
-		<dc:title id="fulltitle">The Italian</dc:title>
+		<dc:title id="fulltitle">The Italian: Or, The Confessional of the Black Penitents: A Romance</dc:title>
 		<meta property="file-as" refines="#fulltitle">Italian, The</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Inquisition</dc:subject>
@@ -50,8 +50,8 @@
 		<meta property="schema:abstract">The union of two young lovers is threatened by a scheming monk.</meta>
 		<dc:description>
 			&lt;p&gt;Vincentio di Vivaldi, the only son and heir of the rich and powerful Marchese di Vivaldi, becomes infatuated with Ellena di Rosalba, a humble young woman from Naples. Desiring her hand in marriage, he seeks to win the affections of both her and her aunt, her guardian.&lt;/p&gt;
-			&lt;p&gt;Although he soon wins the approval of his desired bride, his parents strongly oppose the union, considering it beneath their station. Unable to control her son, the Marchesa instead conspires with a local monk to permanently separate the lovers, and hopefully maintain the dignity of their House.&lt;/p&gt;
-			&lt;p&gt;&lt;i&gt;The Italian&lt;/i&gt; was the last novel published by &lt;a href="https://standardebooks.org/ebooks/ann-radcliffe"&gt;Ann Radcliffe&lt;/a&gt; during her lifetime. Already a respected author of Gothic fiction, here she again employs some of the tropes and concepts associated with the genre, including a “pure” heroine, dark buildings and wicked enemies. Although the novel itself received a mixed reception from critics, the antagonist, Father Schedoni, is considered by some reviewers to be a particular interesting and strong character.&lt;/p&gt;
+			&lt;p&gt;Although he soon wins Ellena’s approval, Vincentio’s parents strongly oppose the union, considering it beneath their station. Unable to control her son, the Marchesa instead conspires with a local monk to permanently separate the lovers, and hopefully maintain the dignity of their house.&lt;/p&gt;
+			&lt;p&gt;&lt;i&gt;The Italian&lt;/i&gt; is the last novel published by &lt;a href="https://standardebooks.org/ebooks/ann-radcliffe"&gt;Ann Radcliffe&lt;/a&gt; during her lifetime. Already a respected author of Gothic fiction, in this book she again employs some of the tropes and concepts associated with the genre, including a “pure” heroine, dark buildings, and wicked enemies. Although the novel itself received a mixed reception from contemporary critics, the antagonist, Father Schedoni, is considered by some to be a particularly interesting and strong character.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<!-- Vol. 1 -->
@@ -63,8 +63,8 @@
 		<!-- Vol. 3 -->
 		<dc:source>https://www.fadedpage.com/showbook.php?pid=20250925</dc:source>
 		<dc:source>https://archive.org/details/bim_eighteenth-century_the-italian-or-the-conf_radcliffe-ann-ward_1797_3_0</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
+		<meta property="schema:wordCount">172670</meta>
+		<meta property="schema:educationalLevel">53.55</meta>
 		<link href="https://en.wikipedia.org/wiki/The_Italian" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
@@ -97,6 +97,10 @@
 		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">tyg</meta>
+		<dc:contributor id="producer-2">Emma Sweeney</dc:contributor>
+		<meta property="file-as" refines="#producer-2">Sweeney, Emma</meta>
+		<link href="https://www.linkedin.com/in/emma-sweeney-554927190/" refines="#producer-2" rel="schema:url"/>
+		<meta property="role" refines="#producer-2" scheme="marc:relators">pfr</meta>
 	</metadata>
 	<manifest>
 		<item href="css/core.css" id="core.css" media-type="text/css"/>
